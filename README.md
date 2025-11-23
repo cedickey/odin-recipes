@@ -1,0 +1,1 @@
+This is a project for a basic recipe website. The goal is to improve my html skills.
